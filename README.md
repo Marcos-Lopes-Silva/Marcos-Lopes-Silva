@@ -15,7 +15,9 @@
 
 **Desenvolvedor full-stack, formado em Engenharia de Software.**
 
-Trabalhei no frontend de uma plataforma de dados para a **Petrobras**, em parceria com o CeMEAI: gerenciamento de estado, visualização de dados e integração com APIs assíncronas. Tenho experiência com mobile (React Native e Kotlin) e testes automatizados.
+Trabalhei no frontend de uma plataforma de dados para a **Petrobras**, em parceria com o CeMEAI: gerenciamento de estado, visualização de dados e integração com APIs assíncronas.
+
+Também atuo no backend com Python/FastAPI e já trabalhei com Java/Spring, PHP/Laravel e serviços na AWS. Tenho experiência com mobile (React Native e Kotlin) e testes automatizados.
 
 | Frontend | Backend | Mobile & Testes |
 |---|---|---|
