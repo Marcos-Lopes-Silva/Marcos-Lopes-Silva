@@ -1,113 +1,92 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Marcos Eduardo Lopes Silva — Engenheiro de Software" width="100%"/>
+  <img src="./assets/banner.svg" alt="Marcos Eduardo Lopes Silva — Desenvolvedor Full-Stack" width="100%"/>
 </p>
 
 <p align="center">
-  <a href="https://marcosls.com"><img src="https://img.shields.io/badge/Portfólio-marcosls.com-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
+  <a href="https://marcosls.com"><img src="https://img.shields.io/badge/Portfólio-marcosls.com-7b9ccc?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
   <a href="https://linkedin.com/in/marcossilva23"><img src="https://img.shields.io/badge/LinkedIn-marcossilva23-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:marcoseduardolopes00@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Engenheiro+de+Software+%F0%9F%92%BB;APIs+REST+%7C+Integra%C3%A7%C3%B5es+%7C+Back-end;Java+%2F+Spring+Boot+%C2%B7+Python+%2F+FastAPI;Bacharel+em+Eng.+de+Software+-+UNIPAMPA" alt="Typing SVG"/>
+  <a href="https://marcosls.com/Marcos_Silva.pdf"><img src="https://img.shields.io/badge/Currículo-PDF-6eaaa8?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Currículo"/></a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 Sobre
 
-- 🔧 Engenheiro de software com **~3 anos** de experiência full-stack, com foco em **construção e integração de APIs REST**
-- 🛢️ Atuei em uma **plataforma de dados intensivos para a Petrobras** (CeMEAI) — análise de confiabilidade e risco de ativos industriais
-- ⚙️ Experiência com **processamento assíncrono**, integração com serviços de terceiros e fluxos de **importação, validação e exportação de dados**
-- 🧑‍🏫 Já fui **Scrum Master** e **mentor** de equipes de estagiários e bolsistas
-- 🎓 Bacharel em **Engenharia de Software** pela UNIPAMPA (2026)
-- 🌎 Português (nativo) · Inglês (avançado)
+**Desenvolvedor full-stack, formado em Engenharia de Software.**
 
-## 🛠️ Tecnologias
+Trabalhei no frontend de uma plataforma de dados para a **Petrobras**, em parceria com o CeMEAI: gerenciamento de estado, visualização de dados e integração com APIs assíncronas. Tenho experiência com mobile (React Native e Kotlin) e testes automatizados.
 
-<h4>Linguagens</h4>
+| Frontend | Backend | Mobile & Testes |
+|---|---|---|
+| React, Next.js, TypeScript, Svelte | Python/FastAPI, Java/Spring Boot, PHP/Laravel | React Native, Kotlin · Jest, Pytest |
+
+## 🛠️ Tecnologias que uso
+
+<h4>Frontend</h4>
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,ts,js,cs,kotlin,php&perline=10" alt="Linguagens"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,svelte,tailwind,html,css&perline=10" alt="React, Next.js, TypeScript, JavaScript, Svelte, Tailwind, HTML5, CSS3"/>
 </p>
 
-<h4>Back-end</h4>
+<h4>Backend</h4>
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,fastapi,dotnet,laravel&perline=10" alt="Back-end"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate"/>
-  <img src="https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle"/>
-  <img src="https://img.shields.io/badge/APIs_REST-005571?style=flat-square&logo=fastapi&logoColor=white" alt="REST"/>
-  <img src="https://img.shields.io/badge/Google_Maps_API-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,py,fastapi,java,spring,php,laravel,kotlin&perline=10" alt="Node.js, Python, FastAPI, Java, Spring Boot, PHP, Laravel, Kotlin"/>
 </p>
 
-<h4>Front-end & Mobile</h4>
+<h4>Dados & Infra</h4>
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,redux,tailwind,materialui,androidstudio&perline=10" alt="Front-end"/>
-  <br/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native"/>
-  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
-  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redux,docker,aws&perline=10" alt="PostgreSQL, MySQL, MongoDB, Redux Toolkit, Docker, AWS"/>
 </p>
 
-<h4>Bancos de dados</h4>
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=10" alt="Bancos de dados"/>
-</p>
-
-<h4>Visualização de dados</h4>
-<p>
-  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js"/>
-  <img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=react&logoColor=white" alt="Recharts"/>
-  <img src="https://img.shields.io/badge/ECharts-AA344D?style=flat-square&logo=apacheecharts&logoColor=white" alt="ECharts"/>
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3dotjs&logoColor=white" alt="D3"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly"/>
-</p>
-
-<h4>Testes, DevOps & Cloud</h4>
-<p>
-  <img src="https://skillicons.dev/icons?i=jest,git,gitlab,github,docker,cloudflare&perline=10" alt="DevOps"/>
-  <br/>
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
-  <img src="https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab CI/CD"/>
-  <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare R2"/>
-  <img src="https://img.shields.io/badge/Scrum-6DB33F?style=flat-square&logo=scrumalliance&logoColor=white" alt="Scrum"/>
-</p>
-
-<h4>IA & Aprendizado por Reforço</h4>
-<p>
-  <img src="https://img.shields.io/badge/Stable--Baselines3-PPO-8A2BE2?style=flat-square&logo=python&logoColor=white" alt="Stable-Baselines3"/>
-  <img src="https://img.shields.io/badge/Gymnasium-0081A5?style=flat-square&logo=openaigym&logoColor=white" alt="Gymnasium"/>
-  <img src="https://img.shields.io/badge/TensorBoard-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorBoard"/>
-</p>
-
-## 🚀 Projetos em destaque
+## 🚀 Projetos
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/Marcos-Lopes-Silva/residencial-viver">Viver — Residencial Geriátrico</a></h3>
-      Sistema de gestão com cadastro de residentes, rotinas de cuidado e controle de acesso por perfil.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=java,spring,react,postgres" height="32"/><br/>
-      🔗 <a href="https://viver.marcosls.com">viver.marcosls.com</a>
+      <h3>🏥 Viver — Residencial Geriátrico</h3>
+      <em>Gestão de cuidados a partir de protótipos reais do cliente</em><br/><br/>
+      Sistema de gestão para o Residencial Geriátrico Viver: cadastro de residentes, rotinas de cuidado e controle de acesso por perfil (administrativo, secretaria, cuidadores, médico, fisioterapeuta e nutricionista). Desenvolvido a partir de proposta e protótipos reais do cliente.<br/><br/>
+      <code>Java</code> <code>Spring Boot</code> <code>Hibernate</code> <code>React</code> <code>PostgreSQL</code><br/><br/>
+      🔗 <a href="https://viver.marcosls.com">Ver ao vivo</a> · <a href="https://github.com/Marcos-Lopes-Silva/residencial-viver">Código</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🚚 Agência de Cargas</h3>
-      Gestão de fretes agenciados conectando embarcadores, transportadoras e motoristas, com base dos 5.570 municípios do IBGE.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=nextjs,ts,postgres,tailwind" height="32"/><br/>
-      🔗 <a href="https://cargas.marcosls.com">cargas.marcosls.com</a>
+      <h3>🛢️ Plataforma de Dados — Petrobras / CeMEAI</h3>
+      <em>Frontend de aplicação de dados intensivos</em><br/><br/>
+      Aplicação web de dados intensivos desenvolvida para a Petrobras em parceria com o CeMEAI. Atuei como principal desenvolvedor do frontend, lidando com fluxos complexos de tratamento de dados, gerenciamento de estado, visualização e geração de relatórios.<br/><br/>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Redux Toolkit</code> <code>FastAPI</code><br/><br/>
+      🔒 Projeto profissional, código privado
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/Marcos-Lopes-Silva/CS2-Viewer">FragVault</a></h3>
-      Faz o parse de demos de Counter-Strike 2 e reconstrói a partida em um mapa 2D interativo, com processamento assíncrono.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=cs,dotnet,svelte,ts,docker,cloudflare" height="32"/><br/>
-      🔗 <a href="https://fragvault.marcosls.com">fragvault.marcosls.com</a>
+      <h3>🚚 Agência de Cargas</h3>
+      <em>Gestão de fretes agenciados: do embarcador ao motorista</em><br/><br/>
+      Sistema interno que conecta embarcadores (quem tem carga) a transportadoras e motoristas autônomos (quem tem veículo). Torna visível o spread da agência e responde "cadê minha carga?" sem depender do WhatsApp, com controle de acesso por papéis, rastreamento de fretes e uma base dos 5.570 municípios do IBGE.<br/><br/>
+      <code>Next.js 16</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle ORM</code> <code>Tailwind</code><br/><br/>
+      🔗 <a href="https://cargas.marcosls.com">Ver ao vivo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎮 <a href="https://github.com/Marcos-Lopes-Silva/RL-RED">Pokémon Red com PPO</a></h3>
-      Agente de aprendizado por reforço que aprende a jogar Pokémon Red: ambiente Gymnasium sobre o PyBoy e funções de recompensa customizadas.<br/><br/>
-      <img src="https://skillicons.dev/icons?i=py" height="32"/>
+      <h3>🎯 FragVault</h3>
+      <em>Replays de CS2 reconstruídos em um mapa 2D</em><br/><br/>
+      Plataforma que faz o parse de demos de Counter-Strike 2 e reconstrói a partida em um mapa 2D interativo, com movimentos e eventos do round. Upload direto para storage em nuvem e processamento assíncrono.<br/><br/>
+      <code>C# / .NET</code> <code>SvelteKit</code> <code>TypeScript</code> <code>Docker</code> <code>Cloudflare R2</code><br/><br/>
+      🔗 <a href="https://fragvault.marcosls.com">Ver ao vivo</a> · <a href="https://github.com/Marcos-Lopes-Silva/CS2-Viewer">Código</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 SAVE — Egressos UNIPAMPA</h3>
+      <em>Construtor de surveys full-stack (liderança de equipe)</em><br/><br/>
+      Plataforma para criar e aplicar pesquisas com egressos dos cursos de computação da UNIPAMPA: construtor de questionários drag-and-drop, autenticação por papéis, internacionalização, dashboards de resultados e exportação em CSV/PDF. Liderei e mentorei a equipe de bolsistas.<br/><br/>
+      <code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code> <code>Redux Toolkit</code> <code>i18n</code><br/><br/>
+      🔗 <a href="https://github.com/Marcos-Lopes-Silva/SAVE">Código</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍲 ReceitasLivres</h3>
+      <em>Projeto pessoal com React e Spring Boot</em><br/><br/>
+      Site de receitas full-stack, construído para praticar a integração entre um frontend em React e uma API REST em Spring Boot, com upload de imagens para o AWS S3.<br/><br/>
+      <code>React</code> <code>TypeScript</code> <code>Java</code> <code>Spring Boot</code> <code>AWS S3</code><br/><br/>
+      🔗 <a href="https://github.com/Marcos-Lopes-Silva/ReceitasLivres">Código</a>
     </td>
   </tr>
 </table>
@@ -115,14 +94,10 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Marcos-Lopes-Silva&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="GitHub Stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcos-Lopes-Silva&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Top Langs"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Marcos-Lopes-Silva&show_icons=true&hide_border=true&locale=pt-br&bg_color=0d0f14&title_color=7b9ccc&icon_color=6eaaa8&text_color=e8e8f0" alt="GitHub Stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcos-Lopes-Silva&layout=compact&hide_border=true&locale=pt-br&bg_color=0d0f14&title_color=7b9ccc&text_color=e8e8f0" alt="Top Langs"/>
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Marcos-Lopes-Silva&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak"/>
-</p>
+## 📫 Contato
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,100:a78bfa&height=100&section=footer" width="100%"/>
-</p>
+Estou disponível para conversas sobre projetos e oportunidades. Me chame por [e-mail](mailto:marcoseduardolopes00@gmail.com), [LinkedIn](https://linkedin.com/in/marcossilva23) ou pelo [portfólio](https://marcosls.com).
